@@ -12,6 +12,11 @@ dependencies = []
 authors = [{name = "Dan Mercede"}]
 license = "MIT"
 
+[project.urls]
+Homepage = "https://www.danmercede.com/works/orion-handoff/"
+Repository = "https://github.com/OrionArchitekton/orion-handoff"
+Issues = "https://github.com/OrionArchitekton/orion-handoff/issues"
+
 [project.scripts]
 orion-handoff = "orion_handoff.cli:main"
 
